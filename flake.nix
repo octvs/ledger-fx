@@ -35,7 +35,7 @@
       in {
         packages.default = pkgs.python3Packages.buildPythonApplication {
           pname = "ledger-fx";
-          version = "0-unstable";
+          version = "0.0.1";
           pyproject = true;
           src = ./.;
           build-system = with pkgs.python3.pkgs; [setuptools];
